@@ -1,0 +1,15 @@
+{
+  "name": "magpie-plugin-arena",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "./index.mjs",
+  "magpie": {
+    "name": "Arena",
+    "summary": {
+      "zh": "Arena 免费额度（platform.arena.ai 取 key，Anthropic 原生）",
+      "en": "Arena free credits (key from platform.arena.ai, Anthropic-native)"
+    },
+    "maxConcurrency": 4,
+    "icon": "data:image/png;base64,__ICON_ARENA__"
+  }
+}
